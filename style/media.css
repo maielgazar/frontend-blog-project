@@ -1,0 +1,367 @@
+/* Sorry for providing media screens more than usual ,
+ this becasue I did the assignment in different days 
+ and I was forgot what i did before and started with new media screens
+ . I will Improve this step in the next assignment. */
+@media screen and (max-width: 576px){
+    .menu{
+        width: 270px;
+    }
+    .menu h2, .menu .up{
+        font-size: 18px;
+    }
+}
+@media screen and (max-width: 767px){
+    .header{
+        min-height: auto;
+        padding-bottom: 40px;
+    }
+    .hero_section{
+        padding-inline: 20px;
+        padding-top: 100px;
+    }
+    .trend h2{
+        font-size: 58px;
+    }
+    .trend p{
+        font-size: 18px;
+    }
+    .buttons_pl_re{
+        gap: 16px;
+    }
+    .read, .play{
+        flex: 1 1 100%;
+        width: 100%;
+        min-height: 72px;
+        margin-bottom: 0;
+    }
+    .featured{
+        top:-5%;
+    }
+    .right{
+        margin-top: 50px;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 1023px){
+    .header{
+        min-height: auto;
+        padding-bottom: 60px;
+    }
+    .hero_section{
+        padding-top: 120px;
+        width: 100%;
+        display: flex;
+        align-items: flex-start;
+        gap: 24px;
+    }
+    .left,
+    .right{
+        width: calc(50% - 12px);
+        min-width: 0;
+    }
+    .trend h2{
+        font-size: 72px;
+    }
+    .trend p{
+        width: 100%;
+    }
+    .buttons_pl_re{
+        width: 100%;
+        gap: 16px;
+    }
+    .read,.play{
+        flex: 1 1 calc(50% - 8px);
+        width: auto;
+        min-height: 72px;
+        margin-bottom: 0;
+    }
+    .right{
+        margin-top: 20px;
+    }
+    .right img{
+        width: 100%;
+    }
+}
+@media screen and (min-width: 1200px){
+    .header{
+        width: 100%;
+        min-height: 900px;
+    }
+    .hero_section{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 50px;
+        padding-inline: 40px;
+        padding-top: 120px;
+        height: auto;
+        width: 100%;
+    }
+    .left{
+        width: 46%;
+    }
+    .right{
+        width: 44%;
+        position: relative;
+    }
+    .trend h2{
+        font-size: 82px;
+        width: 100%;
+    }
+    .trend p{
+        width: 88%;
+        font-size: 24px;
+        padding: 20px;
+        margin-top: 28px;
+    }
+    .buttons_pl_re{
+        width: 88%;
+        gap: 24px;
+        margin-top: 30px;
+    }
+
+    .read, .play{
+        flex: 1 1 calc(50% - 12px);
+        width: auto;
+        min-height: 84px;
+        font-size: 20px;
+        margin-bottom: 0;
+    }
+    .right{
+        margin-right: 25px;
+    }
+    .right img{
+        margin-top: 20px;
+        transform: rotate(3deg);
+    }
+    .featured{
+        top: 0px;
+        right: -20px;
+        font-size: 16px;
+        padding: 10px 24px;
+    }
+     .fire{
+        margin-top: -100px;
+    }
+}
+/* larger desktop  */
+@media screen and (min-width: 1400px){
+    .header{
+        min-height: 930px;
+    }
+    .hero_section{
+        gap: 60px;
+        padding-inline: 45px;
+        padding-top: 115px;
+    }
+    .left{
+        width: 46%;
+    }
+    .right{
+        width: 42%;
+        margin-right: 25px;
+    }
+    .trend h2{
+        font-size: 95px;
+        line-height: 1.03;
+        margin-block: 20px;
+    }
+    .trend p{
+        width: 88%;
+        font-size: 26px;
+        line-height: 1.45;
+        padding: 22px;
+        margin-top: 35px;
+    }
+    .buttons_pl_re{
+        width: 88%;
+        gap: 28px;
+        margin-top: 35px;
+    }
+    .read, .play{
+        min-height: 92px;
+        font-size: 22px;
+    }
+    .featured{
+        top: -22px;
+        right: -28px;
+        font-size: 22px;
+        padding: 12px 26px;
+        box-shadow: 4px 4px black;
+    }
+    .fire{
+        margin-top: -100px;
+    }
+}
+/* tablet */
+@media (min-width: 768px){
+    .latest_articles{
+        padding-inline: 24px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+    .fresh_content{
+        display: block;
+        margin-left: auto;
+        margin-top:-100px;
+        order: 2;
+    }
+    .container_cards{
+        order: 1;
+    }
+    .load{
+        display: block;
+        margin: 30px auto;
+    }
+    .card{
+    padding-top: 30px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    }
+    .image-box{
+        width:50%;
+    }
+    .content{
+        margin-top: 10px;
+    }
+    .info{
+        margin-top: 15px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .info span{
+        width: 47%;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+    }
+    .trend_cate{
+        width: 100%;
+        order: 3;
+    }
+    .trending_box, .categories{
+        width:98%;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+    .footer_bottom p{
+    text-align: center;
+    }
+}
+@media (min-width: 1024px){
+    .latest_articles{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 0 25px;
+    }
+    .trend_cate{
+        width: 31%;
+        margin-top: 30px;
+        position: sticky;
+        top:50px;
+        left:0;
+        margin-right: 20px;
+    }  
+    .trend_text p{
+        text-align: left;
+    } 
+    .container_cards{
+        width: 65%;  
+    }
+    .fresh_content{
+        font-size: 15px;
+        padding: 16px 28px;
+    }
+    .latest_articles h2{
+        margin-bottom: 50px;
+    }
+    .card{
+        height:320px
+    }
+    .content h4{
+        font-size: 24px;
+    }
+    .content p{
+        text-align: left;
+        font-size: 19px;
+    }
+    .persons{
+        display:flex;
+        flex-wrap: wrap;
+        gap:20px;
+    }
+    .p{
+        width:49%;
+    }
+    .join h2,p{
+        text-align: center;
+    }
+    .join{
+        margin-bottom: 50px;
+    }
+    .part{
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 35px;
+    }
+    .left_part{
+        width: 46%;
+    }
+    .right_part{
+        width: 45%;
+        margin-top: 0;
+        margin-left: 10px;
+        margin-right: 20px;
+    }
+    .pros span{
+        font-size: 18px;
+    }
+    .p .name{
+        font-size: 30px;
+    }
+    .job , .desc{
+        font-size: 16px;
+    }
+    .footer_container{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    .footer_left{
+        width:39%;
+    }
+    .footer_right{
+        width: 39%;
+    }
+    .footer_mid{
+        width:20%;
+    }
+    .footer_mid h4, .footer_right h4{
+        margin-top: 10px;
+    }
+    .footer_mid{
+        margin-left: 50px;
+        margin-right: 0px;
+    }
+    .footer_bottom p{
+        text-align: center;
+    }
+    .footer_left p{
+        text-align: left;
+        font-size: 19px;
+        line-height: 1.6;
+        margin-top: 20px;
+    }
+    .footer_right p{
+        text-align: left;
+    }
+}
